@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>E:/prj/PixelMC/Content/songs/overworld0.mp3</SourceFile>
+  <SourceTime>2025-06-23T12:59:06.7187513+07:00</SourceTime>
+  <DestFile>E:/prj/PixelMC/Content/bin/DesktopGL/Content/songs/overworld0.xnb</DestFile>
+  <DestTime>2025-06-23T22:38:45.0728982+07:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2025-06-02T17:31:02+07:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2025-06-02T17:31:02+07:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Medium</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>E:/prj/PixelMC/Content/bin/DesktopGL/Content/songs/overworld0.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>

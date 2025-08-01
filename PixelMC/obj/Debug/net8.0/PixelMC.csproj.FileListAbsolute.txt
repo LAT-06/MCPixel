@@ -1,0 +1,663 @@
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/bedNS.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/bedWE.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltE.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltN.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltS.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltW.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/bench.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/block.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/boat.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone0.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone2.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone3.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat0.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat2.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat3.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/chair.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/chest.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/chicken.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog0.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog2.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog3.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/fish.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/flower0.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/flower1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/flower2.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/furnace.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/furnace_lit.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/lantern.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/mob.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/player.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/player_lifting.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/stair_down.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/stair_up.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/stool.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/table.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/torch.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree0.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree2.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree3.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree4.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath0.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath2.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath3.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/entity/zombie.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/gui/background.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/gui/border_circle.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/gui/border_square.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/gui/circle.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/gui/healthbar.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/gui/map.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/gui/map_overlay.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/bag.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage0.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage2.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage3.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/craft.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/cross.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/cursor_focus.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/cursor_target.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/cusor.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/equipment.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/health.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/home.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/load.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/map.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_blue.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_green.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerE.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerN.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerS.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerW.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_red.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_yellow.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/more.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/new.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/pause.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/people.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/peoples.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/peoples_add.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/power.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/remove.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/save.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/save_load.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/save_new.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/stats.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_east.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_north.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_south.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_west.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/icon/tick.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_gold.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_iron.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_stone.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_wood.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/belt.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/bench.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/boat.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/floor_grass.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/floor_plank.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/floor_sand.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_gold.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_iron.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_stone.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_wood.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/lighter.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/material_stone.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/material_wood_log.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/material_wood_plank.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/material_wood_stick.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/ore_coal.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/ore_flint.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/ore_iron.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_gold.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_iron.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_stone.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_wood.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/seed_oak.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/seed_pine.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_gold.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_iron.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_stone.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_wood.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_gold.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_iron.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_stone.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_wood.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/tnt.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/item/wall_wood_plank.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/light.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/logo.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/none.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/shadow.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/dirt.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/fence.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/fence_post.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/grass.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/iron_ore.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/none1.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/sand.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/stone.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/void.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/water.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/wood_floor.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/tile/wood_wall.png
+E:/prj/PixelMC/bin/Debug/net8.0/assets/water.png
+E:/prj/PixelMC/bin/Debug/net8.0/Content/effects/swing0.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/effects/swing1.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/effects/swing2.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/effects/ui0.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/effects/ui1.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Fonts/alagard.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Fonts/hack.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Fonts/romulus.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/creatures.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/entities.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/fence.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/fence_post.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/grass.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/gui.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/healthbar.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/icons.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/items.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/maker-logo.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/map.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/map_icon.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/map_overlay.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/rock.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/Images/tiles.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/songs/overworld0.ogg
+E:/prj/PixelMC/bin/Debug/net8.0/Content/songs/overworld0.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/songs/theme0.ogg
+E:/prj/PixelMC/bin/Debug/net8.0/Content/songs/theme0.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest0.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest1.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest2.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest3.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain0.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain1.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain2.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain3.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain4.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/effects/light.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/effects/shadow.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/effects/water.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/chicken.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/dog.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/player.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/player_lifting.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/zombie.xnb
+E:/prj/PixelMC/bin/Debug/net8.0/PixelMC.exe
+E:/prj/PixelMC/bin/Debug/net8.0/PixelMC.deps.json
+E:/prj/PixelMC/bin/Debug/net8.0/PixelMC.runtimeconfig.json
+E:/prj/PixelMC/bin/Debug/net8.0/PixelMC.dll
+E:/prj/PixelMC/bin/Debug/net8.0/PixelMC.pdb
+E:/prj/PixelMC/bin/Debug/net8.0/MonoGame.Framework.dll
+E:/prj/PixelMC/bin/Debug/net8.0/NVorbis.dll
+E:/prj/PixelMC/bin/Debug/net8.0/ZKWeb.System.Drawing.dll
+E:/prj/PixelMC/bin/Debug/net8.0/runtimes/linux-x64/native/libopenal.so.1
+E:/prj/PixelMC/bin/Debug/net8.0/runtimes/osx/native/libopenal.1.dylib
+E:/prj/PixelMC/bin/Debug/net8.0/runtimes/win-x64/native/soft_oal.dll
+E:/prj/PixelMC/bin/Debug/net8.0/runtimes/win-x86/native/soft_oal.dll
+E:/prj/PixelMC/bin/Debug/net8.0/runtimes/linux-x64/native/libSDL2-2.0.so.0
+E:/prj/PixelMC/bin/Debug/net8.0/runtimes/osx/native/libSDL2.dylib
+E:/prj/PixelMC/bin/Debug/net8.0/runtimes/win-x64/native/SDL2.dll
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.csproj.AssemblyReference.cache
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.GeneratedMSBuildEditorConfig.editorconfig
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.AssemblyInfoInputs.cache
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.AssemblyInfo.cs
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.csproj.CoreCompileInputs.cache
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.csproj.Up2Date
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.dll
+E:/prj/PixelMC/obj/Debug/net8.0/refint/PixelMC.dll
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.pdb
+E:/prj/PixelMC/obj/Debug/net8.0/PixelMC.genruntimeconfig.cache
+E:/prj/PixelMC/obj/Debug/net8.0/ref/PixelMC.dll
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/bedNS.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/bedWE.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltE.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltN.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltS.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/beltW.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/bench.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/block.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/boat.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone0.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone2.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/bone3.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat0.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat2.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/cat3.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/chair.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/chest.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/chicken.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog0.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog2.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/dog3.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/fish.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/flower0.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/flower1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/flower2.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/furnace.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/furnace_lit.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/lantern.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/mob.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/player.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/player_lifting.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/stair_down.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/stair_up.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/stool.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/table.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/torch.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree0.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree2.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree3.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/tree4.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath0.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath2.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/weath3.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/entity/zombie.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/gui/background.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/gui/border_circle.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/gui/border_square.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/gui/circle.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/gui/healthbar.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/gui/map.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/gui/map_overlay.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/bag.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage0.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage2.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/break_stage3.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/craft.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/cross.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/cursor_focus.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/cursor_target.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/cusor.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/equipment.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/health.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/home.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/load.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/map.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_blue.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_green.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerE.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerN.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerS.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_playerW.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_red.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/marker_yellow.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/more.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/new.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/pause.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/people.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/peoples.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/peoples_add.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/power.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/remove.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/save.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/save_load.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/save_new.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/stats.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_east.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_north.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_south.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/swing_west.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/icon/tick.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_gold.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_iron.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_stone.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/axe_wood.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/belt.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/bench.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/boat.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/floor_grass.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/floor_plank.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/floor_sand.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_gold.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_iron.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_stone.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/hoe_wood.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/lighter.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/material_stone.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/material_wood_log.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/material_wood_plank.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/material_wood_stick.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/ore_coal.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/ore_flint.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/ore_iron.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_gold.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_iron.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_stone.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/pickaxe_wood.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/seed_oak.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/seed_pine.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_gold.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_iron.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_stone.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/shovel_wood.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_gold.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_iron.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_stone.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/sword_wood.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/tnt.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/item/wall_wood_plank.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/light.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/logo.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/none.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/shadow.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/dirt.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/fence.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/fence_post.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/grass.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/iron_ore.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/none1.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/sand.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/stone.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/void.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/water.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/wood_floor.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/tile/wood_wall.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/assets/water.png
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/effects/swing0.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/effects/swing1.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/effects/swing2.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/effects/ui0.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/effects/ui1.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Fonts/alagard.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Fonts/hack.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Fonts/romulus.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/creatures.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/entities.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/fence.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/fence_post.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/grass.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/gui.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/healthbar.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/icons.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/items.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/maker-logo.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/map.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/map_icon.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/map_overlay.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/rock.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/Images/tiles.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/songs/overworld0.ogg
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/songs/overworld0.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/songs/theme0.ogg
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/songs/theme0.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest0.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest1.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest2.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/forest3.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain0.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain1.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain2.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain3.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/backgrounds/montain4.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/effects/light.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/effects/shadow.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/effects/water.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/chicken.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/dog.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/player.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/player_lifting.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/Content/textures/entities/zombie.xnb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/PixelMC
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/PixelMC.deps.json
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/PixelMC.runtimeconfig.json
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/PixelMC.dll
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/PixelMC.pdb
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/MonoGame.Framework.dll
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/NVorbis.dll
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/ZKWeb.System.Drawing.dll
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/runtimes/linux-x64/native/libopenal.so.1
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/runtimes/osx/native/libopenal.1.dylib
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/runtimes/win-x64/native/soft_oal.dll
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/runtimes/win-x86/native/soft_oal.dll
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/runtimes/linux-x64/native/libSDL2-2.0.so.0
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/runtimes/osx/native/libSDL2.dylib
+/run/media/lat/DATA E/prj/PixelMC/bin/Debug/net8.0/runtimes/win-x64/native/SDL2.dll
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.csproj.AssemblyReference.cache
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.GeneratedMSBuildEditorConfig.editorconfig
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.AssemblyInfoInputs.cache
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.AssemblyInfo.cs
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.csproj.CoreCompileInputs.cache
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.csproj.Up2Date
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.dll
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/refint/PixelMC.dll
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.pdb
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/PixelMC.genruntimeconfig.cache
+/run/media/lat/DATA E/prj/PixelMC/obj/Debug/net8.0/ref/PixelMC.dll
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\bedNS.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\bedWE.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\beltE.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\beltN.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\beltS.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\beltW.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\bench.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\block.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\boat.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\bone0.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\bone1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\bone2.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\bone3.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\cat0.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\cat1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\cat2.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\cat3.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\chair.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\chest.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\chicken.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\dog0.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\dog1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\dog2.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\dog3.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\fish.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\flower0.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\flower1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\flower2.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\furnace.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\furnace_lit.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\lantern.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\mob.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\player.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\player_lifting.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\stair_down.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\stair_up.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\stool.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\table.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\torch.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\tree0.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\tree1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\tree2.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\tree3.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\tree4.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\weath0.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\weath1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\weath2.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\weath3.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\entity\zombie.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\gui\background.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\gui\border_circle.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\gui\border_square.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\gui\circle.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\gui\healthbar.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\gui\map.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\gui\map_overlay.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\bag.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\break_stage0.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\break_stage1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\break_stage2.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\break_stage3.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\craft.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\cross.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\cursor_focus.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\cursor_target.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\cusor.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\equipment.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\health.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\home.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\load.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\map.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_blue.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_green.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_playerE.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_playerN.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_playerS.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_playerW.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_red.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\marker_yellow.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\more.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\new.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\pause.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\people.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\peoples.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\peoples_add.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\power.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\remove.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\save.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\save_load.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\save_new.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\stats.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\swing_east.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\swing_north.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\swing_south.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\swing_west.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\icon\tick.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\axe_gold.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\axe_iron.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\axe_stone.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\axe_wood.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\belt.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\bench.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\boat.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\floor_grass.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\floor_plank.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\floor_sand.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\hoe_gold.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\hoe_iron.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\hoe_stone.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\hoe_wood.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\lighter.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\material_stone.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\material_wood_log.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\material_wood_plank.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\material_wood_stick.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\ore_coal.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\ore_flint.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\ore_iron.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\pickaxe_gold.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\pickaxe_iron.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\pickaxe_stone.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\pickaxe_wood.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\seed_oak.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\seed_pine.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\shovel_gold.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\shovel_iron.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\shovel_stone.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\shovel_wood.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\sword_gold.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\sword_iron.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\sword_stone.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\sword_wood.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\tnt.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\item\wall_wood_plank.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\light.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\logo.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\none.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\shadow.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\dirt.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\fence.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\fence_post.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\grass.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\iron_ore.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\none1.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\sand.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\stone.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\void.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\water.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\wood_floor.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\tile\wood_wall.png
+E:\prj\PixelMC\bin\Debug\net8.0\assets\water.png
+E:\prj\PixelMC\bin\Debug\net8.0\Content\effects\swing0.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\effects\swing1.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\effects\swing2.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\effects\ui0.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\effects\ui1.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Fonts\alagard.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Fonts\hack.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Fonts\romulus.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\creatures.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\entities.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\fence.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\fence_post.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\grass.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\gui.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\healthbar.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\icons.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\items.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\maker-logo.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\map.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\map_icon.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\map_overlay.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\rock.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\Images\tiles.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\songs\overworld0.ogg
+E:\prj\PixelMC\bin\Debug\net8.0\Content\songs\overworld0.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\songs\theme0.ogg
+E:\prj\PixelMC\bin\Debug\net8.0\Content\songs\theme0.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\forest0.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\forest1.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\forest2.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\forest3.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\montain0.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\montain1.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\montain2.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\montain3.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\backgrounds\montain4.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\effects\light.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\effects\shadow.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\effects\water.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\entities\chicken.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\entities\dog.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\entities\player.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\entities\player_lifting.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\Content\textures\entities\zombie.xnb
+E:\prj\PixelMC\bin\Debug\net8.0\PixelMC.exe
+E:\prj\PixelMC\bin\Debug\net8.0\PixelMC.deps.json
+E:\prj\PixelMC\bin\Debug\net8.0\PixelMC.runtimeconfig.json
+E:\prj\PixelMC\bin\Debug\net8.0\PixelMC.dll
+E:\prj\PixelMC\bin\Debug\net8.0\PixelMC.pdb
+E:\prj\PixelMC\bin\Debug\net8.0\MonoGame.Framework.dll
+E:\prj\PixelMC\bin\Debug\net8.0\NVorbis.dll
+E:\prj\PixelMC\bin\Debug\net8.0\ZKWeb.System.Drawing.dll
+E:\prj\PixelMC\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so.1
+E:\prj\PixelMC\bin\Debug\net8.0\runtimes\osx\native\libopenal.1.dylib
+E:\prj\PixelMC\bin\Debug\net8.0\runtimes\win-x64\native\soft_oal.dll
+E:\prj\PixelMC\bin\Debug\net8.0\runtimes\win-x86\native\soft_oal.dll
+E:\prj\PixelMC\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+E:\prj\PixelMC\bin\Debug\net8.0\runtimes\osx\native\libSDL2.dylib
+E:\prj\PixelMC\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.csproj.AssemblyReference.cache
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.GeneratedMSBuildEditorConfig.editorconfig
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.AssemblyInfoInputs.cache
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.AssemblyInfo.cs
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.csproj.CoreCompileInputs.cache
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.csproj.Up2Date
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.dll
+E:\prj\PixelMC\obj\Debug\net8.0\refint\PixelMC.dll
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.pdb
+E:\prj\PixelMC\obj\Debug\net8.0\PixelMC.genruntimeconfig.cache
+E:\prj\PixelMC\obj\Debug\net8.0\ref\PixelMC.dll

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>E:/prj/PixelMC/Content/songs/theme0.ogg</SourceFile>
+  <SourceTime>2025-06-23T12:59:06.7291508+07:00</SourceTime>
+  <DestFile>E:/prj/PixelMC/Content/bin/DesktopGL/Content/songs/theme0.xnb</DestFile>
+  <DestTime>2025-06-23T22:38:45.9947687+07:00</DestTime>
+  <Importer>OggImporter</Importer>
+  <ImporterTime>2025-06-02T17:31:02+07:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2025-06-02T17:31:02+07:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>E:/prj/PixelMC/Content/bin/DesktopGL/Content/songs/theme0.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>

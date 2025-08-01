@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\prj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\framework\\noise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\framework\\noise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\registry\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\registry\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\scenes\\tabs\\savetab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\scenes\\tabs\\savetab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\registry\\tiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\registry\\tiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\worlds\\chunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\worlds\\chunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\storage\\chunkstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\storage\\chunkstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\storage\\entitystorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\storage\\entitystorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\storage\\levelstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\storage\\levelstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\storage\\playerstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\storage\\playerstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\storage\\worldstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\storage\\worldstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\framework\\data\\jsonwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\framework\\data\\jsonwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\launcher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\launcher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\worlds\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\worlds\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\framework\\graphic\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\framework\\graphic\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|e:\\prj\\pixelmc\\game\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C461CD5-BCE5-40B1-A131-DA4CF9AE8721}|PixelMC\\PixelMC.csproj|solutionrelative:pixelmc\\game\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Noise.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Framework\\Noise.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Framework\\Noise.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Framework\\Noise.cs",
+              "RelativeToolTip": "PixelMC\\Framework\\Noise.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwIIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:32:16.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GENERATOR.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Registry\\GENERATOR.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Registry\\GENERATOR.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Registry\\GENERATOR.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Registry\\GENERATOR.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAwwP4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:29:46.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TILES.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Registry\\TILES.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Registry\\TILES.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Registry\\TILES.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Registry\\TILES.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:04:03.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EntityStorage.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Storage\\EntityStorage.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Storage\\EntityStorage.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Storage\\EntityStorage.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Storage\\EntityStorage.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:02:06.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LevelStorage.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Storage\\LevelStorage.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Storage\\LevelStorage.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Storage\\LevelStorage.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Storage\\LevelStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:02:05.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerStorage.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Storage\\PlayerStorage.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Storage\\PlayerStorage.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Storage\\PlayerStorage.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Storage\\PlayerStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:02:04.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorldStorage.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Storage\\WorldStorage.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Storage\\WorldStorage.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Storage\\WorldStorage.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Storage\\WorldStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:01:59.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SaveTab.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Scenes\\Tabs\\SaveTab.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Scenes\\Tabs\\SaveTab.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Scenes\\Tabs\\SaveTab.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Scenes\\Tabs\\SaveTab.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:57:44.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JsonWriter.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Framework\\Data\\JsonWriter.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Framework\\Data\\JsonWriter.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Framework\\Data\\JsonWriter.cs",
+              "RelativeToolTip": "PixelMC\\Framework\\Data\\JsonWriter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:55:47.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\GameState.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\GameState.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\GameState.cs",
+              "RelativeToolTip": "PixelMC\\Game\\GameState.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAABFwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:48:38.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Chunk.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Worlds\\Chunk.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Worlds\\Chunk.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Worlds\\Chunk.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Worlds\\Chunk.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:41:35.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChunkStorage.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Storage\\ChunkStorage.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Storage\\ChunkStorage.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Storage\\ChunkStorage.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Storage\\ChunkStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:34:17.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Camera.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Framework\\Graphic\\Camera.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Framework\\Graphic\\Camera.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Framework\\Graphic\\Camera.cs",
+              "RelativeToolTip": "PixelMC\\Framework\\Graphic\\Camera.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBMwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:30:11.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Camera.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Camera.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Camera.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Camera.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Camera.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAABFwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:30:11.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Level.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Game\\Worlds\\Level.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Game\\Worlds\\Level.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Game\\Worlds\\Level.cs",
+              "RelativeToolTip": "PixelMC\\Game\\Worlds\\Level.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAABFwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:30:11.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\prj\\PixelMC\\Launcher\\Program.cs",
+              "RelativeDocumentMoniker": "PixelMC\\Launcher\\Program.cs",
+              "ToolTip": "E:\\prj\\PixelMC\\Launcher\\Program.cs",
+              "RelativeToolTip": "PixelMC\\Launcher\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:00:31.863Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

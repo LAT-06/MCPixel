@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>HiDef</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>E:/prj/PixelMC/Content/effects/swing0.wav</File>
+    <File>E:/prj/PixelMC/Content/effects/swing1.wav</File>
+    <File>E:/prj/PixelMC/Content/effects/swing2.wav</File>
+    <File>E:/prj/PixelMC/Content/effects/ui0.ogg</File>
+    <File>E:/prj/PixelMC/Content/effects/ui1.wav</File>
+    <File>E:/prj/PixelMC/Content/Fonts/alagard.spritefont</File>
+    <File>E:/prj/PixelMC/Content/Fonts/hack.spritefont</File>
+    <File>E:/prj/PixelMC/Content/Fonts/romulus.spritefont</File>
+    <File>E:/prj/PixelMC/Content/Images/creatures.png</File>
+    <File>E:/prj/PixelMC/Content/Images/entities.png</File>
+    <File>E:/prj/PixelMC/Content/Images/fence.png</File>
+    <File>E:/prj/PixelMC/Content/Images/fence_post.png</File>
+    <File>E:/prj/PixelMC/Content/Images/grass.png</File>
+    <File>E:/prj/PixelMC/Content/Images/gui.png</File>
+    <File>E:/prj/PixelMC/Content/Images/healthbar.png</File>
+    <File>E:/prj/PixelMC/Content/Images/icons.png</File>
+    <File>E:/prj/PixelMC/Content/Images/items.png</File>
+    <File>E:/prj/PixelMC/Content/Images/maker-logo.png</File>
+    <File>E:/prj/PixelMC/Content/Images/map.png</File>
+    <File>E:/prj/PixelMC/Content/Images/map_icon.png</File>
+    <File>E:/prj/PixelMC/Content/Images/map_overlay.png</File>
+    <File>E:/prj/PixelMC/Content/Images/rock.png</File>
+    <File>E:/prj/PixelMC/Content/Images/tiles.png</File>
+    <File>E:/prj/PixelMC/Content/songs/overworld0.mp3</File>
+    <File>E:/prj/PixelMC/Content/songs/theme0.ogg</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/forest0.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/forest1.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/forest2.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/forest3.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/montain0.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/montain1.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/montain2.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/montain3.png</File>
+    <File>E:/prj/PixelMC/Content/textures/backgrounds/montain4.png</File>
+    <File>E:/prj/PixelMC/Content/textures/effects/light.png</File>
+    <File>E:/prj/PixelMC/Content/textures/effects/shadow.png</File>
+    <File>E:/prj/PixelMC/Content/textures/effects/water.png</File>
+    <File>E:/prj/PixelMC/Content/textures/entities/chicken.png</File>
+    <File>E:/prj/PixelMC/Content/textures/entities/dog.png</File>
+    <File>E:/prj/PixelMC/Content/textures/entities/player.png</File>
+    <File>E:/prj/PixelMC/Content/textures/entities/player_lifting.png</File>
+    <File>E:/prj/PixelMC/Content/textures/entities/zombie.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
